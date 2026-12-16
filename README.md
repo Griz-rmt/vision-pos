@@ -18,10 +18,13 @@ Tersedia dalam **dua mode operasi**:
 - 🛒 Keranjang kasir: tambah/hapus/kuantitas
 - 💳 Pembayaran: QRIS, Tunai (kembalian otomatis), Debit, E-Wallet
 - 🧾 Struk transaksi (tampil di layar + download `.txt`)
-- 📦 Katalog produk: CRUD, 7 produk default
+- 📦 Katalog produk: CRUD, 88 produk default
 - 📑 Riwayat transaksi dengan export CSV
 - ⚙️ Sinkronisasi kelas model `.pt` ke katalog kasir otomatis
 
+---
+## Dataset
+- https://app.roboflow.com/hirakazes-workspace/my-first-project-i2l8h/overview
 ---
 
 ## Struktur Proyek

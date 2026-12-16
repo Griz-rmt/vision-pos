@@ -1,0 +1,93 @@
+path: (Your Path)
+train: images/train
+val: images/valid
+test: images/test
+names:
+- FreshC Fruity
+- Hotin DCL
+- Maya Sarden
+- Minyak Telon
+- Panadol B
+- Royal Jeju
+- Ultra FC
+- Teh Gelas
+- Beng-Beng
+- Chocolatos
+- Nabati Wafer
+- Oreo
+- Superstar
+- Coca-Cola
+- Indomie Ayam Bawang
+- Indomie Goreng
+- Mie Sedaap Kari Spesial
+- You C 1000 Lemon Water
+- Ajinomoto
+- Gery Saluut Coconut
+- Kecap Manis Indofood
+- Sambal Pedas Indofood
+- Lifebuoy Total 10
+- Mentos Mint
+- Mimi Kids Cokelat
+- Popmie Rasa Ayam
+- Prochiz Gold Cheddar
+- Sasa Santan Kelapa
+- UHT Full Cream 946 ml
+- UHT Strawberry 225 ml
+- UHT Swiss Chocolate 946 ml
+- Bihun Asam Pedas
+- Bihun Laksa
+- Charm
+- Chitato
+- Cotton Buds
+- Daia Softener
+- Del Monte Sauce
+- Double Tape
+- Fitri Oil
+- Frisian Flag
+- Glue
+- Sugar
+- Minyak Kayu Putih
+- Mama Lemon
+- Merpati
+- Mie Sedaap
+- Nabati Korean
+- Nabati Lava
+- Nuvo
+- Pepsodent
+- Polytex Sponge
+- Pop Ice Grape
+- Popmie Ayam Bawang
+- Royco
+- Salt Cheese
+- Sambal Terasi
+- Scissors
+- Soy Sauce
+- Sun Kara
+- Super Pell
+- Tape
+- Tea
+- Flour
+- Tissue
+- Nabati Coklat
+- Nabati Keju
+- Nabati Stroberi
+- Darlie
+- Dettol
+- Frisian Flag Full Cream
+- Golda
+- Harumas
+- Hatari
+- Isoplus
+- Lasegar Lemon
+- Lasegar Orange
+- Lemonia
+- Malkist
+- Mie Sedaap Ayam Spesial
+- Nu Green Tea
+- NutriBoost
+- Potabee Ayam Bakar
+- Potabee Seaweed
+- Sariwangi
+- Vinda
+- Yeo's
+- Teh Kotak
